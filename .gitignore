@@ -1,0 +1,7 @@
+node_modules/
+../asp-net-angular-transaction-management-fullstack-level-1-174f1/cypress/videos
+../asp-net-angular-transaction-management-fullstack-level-1-174f1/cypress/plugins
+../asp-net-angular-transaction-management-fullstack-level-1-174f1/cypress/screenshots
+../asp-net-angular-transaction-management-fullstack-level-1-174f1/cypress/support
+
+.idea
